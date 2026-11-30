@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "ads": {
+    "interstitialEnabled": true,
+    "graceMinutes": 5,
+    "interstitialFromLevel": 4,
+    "interstitialGapSec": 45,
+    "firstSessionLevelsPerInterstitial": 2,
+    "bannerEnabled": true,
+    "bannerFromLevel": 4,
+    "appOpenEnabled": true,
+    "appOpenMinBackgroundSec": 30,
+    "appOpenCooldownHours": 4,
+    "removeAdsOfferAfter": 3,
+    "rewardStarMultiplier": 3,
+    "autoFinishAtPercent": 90,
+    "dailyGiftStars": 3
+  }
+}
